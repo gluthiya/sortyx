@@ -68,3 +68,22 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+# Sortyx UI
+
+Simple React UI for the Sortyx recycling rewards app.
+
+Quick start:
+1. Copy your secrets to a local `.env`:
+   REACT_APP_API_URL=http://localhost:5000
+   REACT_APP_SECRET_KEY=...
+2. Install and run:
+   npm install
+   npm start
+
+Build:
+   npm run build
+
+Notes:
+- Do NOT commit `.env`. It's already listed in `.gitignore`.
+- Use the GitHub instructions in the project root to create a repo and push.
